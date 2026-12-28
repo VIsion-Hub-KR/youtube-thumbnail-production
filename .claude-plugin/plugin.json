@@ -1,0 +1,11 @@
+{
+  "name": "youtube-thumbnail-production",
+  "description": "영상이나 대본으로 유튜브 썸네일 시안 7가지를 만들고, 고른 것만 1280×720으로 완성하는 스킬",
+  "author": {
+    "name": "VIsion-Hub-KR"
+  },
+  "homepage": "https://github.com/VIsion-Hub-KR/youtube-thumbnail-production",
+  "repository": "https://github.com/VIsion-Hub-KR/youtube-thumbnail-production",
+  "keywords": ["youtube", "thumbnail", "design"],
+  "license": "MIT"
+}

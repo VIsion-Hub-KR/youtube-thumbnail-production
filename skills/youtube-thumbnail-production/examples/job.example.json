@@ -1,0 +1,437 @@
+{
+ "title": "예시 시리즈 — Codex로 Slack·Notion 연결하기",
+ "root": ".",
+ "logos": {
+  "chatgpt": "00_source/logos/chatgpt.png",
+  "codex": "00_source/logos/codex.png",
+  "slack": "00_source/logos/slack.png",
+  "notion": "00_source/logos/notion.png"
+ },
+ "episodes": [
+  {
+   "id": "01",
+   "label": "ChatGPT 가입과 Plus 결제",
+   "title": [
+    "ChatGPT 앱",
+    "가입과 Plus 결제"
+   ],
+   "title3": [
+    [
+     "ChatGPT 앱",
+     104
+    ],
+    [
+     "가입과",
+     150
+    ],
+    [
+     "Plus 결제",
+     150
+    ]
+   ],
+   "tag": "Codex에 Slack·Notion 연결",
+   "key": "Plus 결제",
+   "main_icon": "chatgpt",
+   "screen": [
+    "00_source/frames/01_plus_features.png",
+    [
+     0,
+     0,
+     710,
+     560
+    ]
+   ],
+   "cards": [
+    [
+     "00_source/frames/01_plus_features.png",
+     [
+      0,
+      0,
+      710,
+      560
+     ]
+    ],
+    [
+     "00_source/frames/01_plan.png",
+     [
+      690,
+      0,
+      1360,
+      352
+     ]
+    ]
+   ],
+   "s1": {
+    "bg": "hero-01",
+    "fit": 0.8,
+    "objs": [
+     [
+      "logo",
+      [
+       500,
+       18,
+       770,
+       274
+      ]
+     ]
+    ]
+   },
+   "s2": {
+    "chain": [
+     "codex",
+     "slack",
+     "notion"
+    ],
+    "dim": true,
+    "medal": {
+     "bg": "hero-01",
+     "box": [
+      460,
+      10,
+      810,
+      360
+     ]
+    }
+   },
+   "s4": {
+    "bg": "ring-01",
+    "fit": 0.8,
+    "ring": [
+     360,
+     0,
+     920,
+     382
+    ]
+   },
+   "s6": {
+    "bg": "character-01",
+    "color": "mint"
+   },
+   "s7": {
+    "kind": "to_tile",
+    "from": "chatgpt",
+    "tile_text": "Plus"
+   }
+  },
+  {
+   "id": "02",
+   "label": "앱 설치와 연결",
+   "title": [
+    "Codex에",
+    "Slack·Notion 연결"
+   ],
+   "title3": [
+    [
+     "Codex에",
+     104
+    ],
+    [
+     "Slack·Notion",
+     128
+    ],
+    [
+     "연결",
+     190
+    ]
+   ],
+   "tag": "앱 설치와 연결",
+   "key": "Slack·Notion",
+   "main_icon": "codex",
+   "screen": [
+    "00_source/frames/02_notion_ready.png",
+    [
+     40,
+     50,
+     1000,
+     700
+    ]
+   ],
+   "cards": [
+    [
+     "00_source/frames/02_notion_ready.png",
+     [
+      40,
+      50,
+      1000,
+      700
+     ]
+    ],
+    [
+     "00_source/frames/02_slack_channel.png",
+     [
+      0,
+      0,
+      980,
+      580
+     ]
+    ]
+   ],
+   "s1": {
+    "bg": "hero-02",
+    "dy": 30,
+    "objs": [
+     [
+      "plug",
+      [
+       240,
+       0,
+       1060,
+       260
+      ]
+     ]
+    ],
+    "icons": [
+     [
+      "codex",
+      118,
+      [
+       462,
+       155
+      ]
+     ],
+     [
+      "slack",
+      92,
+      [
+       860,
+       155
+      ]
+     ],
+     [
+      "notion",
+      86,
+      [
+       962,
+       155
+      ]
+     ]
+    ]
+   },
+   "s2": {
+    "chain": [
+     "codex",
+     "slack",
+     "notion"
+    ],
+    "dim": false,
+    "medal": {
+     "bg": "hero-02",
+     "box": [
+      500,
+      0,
+      860,
+      360
+     ]
+    }
+   },
+   "s4": {
+    "bg": "ring-electric",
+    "ring": [
+     460,
+     0,
+     820,
+     372
+    ],
+    "icons": [
+     [
+      "codex",
+      230,
+      [
+       640,
+       184
+      ],
+      null,
+      [
+       90,
+       140,
+       255
+      ]
+     ],
+     [
+      "slack",
+      112,
+      [
+       250,
+       190
+      ],
+      null,
+      [
+       170,
+       110,
+       255
+      ]
+     ],
+     [
+      "notion",
+      106,
+      [
+       1030,
+       190
+      ],
+      null,
+      [
+       170,
+       110,
+       255
+      ]
+     ]
+    ]
+   },
+   "s6": {
+    "bg": "character-02",
+    "color": "lav",
+    "bubble": [
+     "slack",
+     "notion"
+    ]
+   },
+   "s7": {
+    "kind": "hub",
+    "center": "codex",
+    "spokes": [
+     "slack",
+     "notion"
+    ]
+   }
+  },
+  {
+   "id": "03",
+   "label": "나만의 날씨 리포터 만들기",
+   "title": [
+    "나만의 날씨",
+    "리포터 만들기"
+   ],
+   "title3": [
+    [
+     "나만의 날씨",
+     104
+    ],
+    [
+     "리포터",
+     170
+    ],
+    [
+     "만들기",
+     170
+    ]
+   ],
+   "tag": "",
+   "key": "리포터",
+   "main_icon": "codex",
+   "screen": [
+    "00_source/frames/03_weather_app.png",
+    [
+     0,
+     0,
+     960,
+     650
+    ]
+   ],
+   "cards": [
+    [
+     "00_source/frames/03_weather_app.png",
+     [
+      0,
+      0,
+      960,
+      650
+     ]
+    ],
+    [
+     "00_source/frames/03_notion_record.png",
+     [
+      0,
+      0,
+      1780,
+      960
+     ]
+    ],
+    [
+     "00_source/frames/03_slack_message.png",
+     [
+      0,
+      0,
+      1397,
+      300
+     ]
+    ]
+   ],
+   "s1": {
+    "bg": "hero-03",
+    "objs": [
+     [
+      "robot",
+      [
+       540,
+       10,
+       830,
+       300
+      ]
+     ]
+    ],
+    "icons": [
+     [
+      "slack",
+      108,
+      [
+       328,
+       120
+      ]
+     ],
+     [
+      "notion",
+      100,
+      [
+       452,
+       120
+      ]
+     ]
+    ]
+   },
+   "s2": {
+    "chain": [
+     "codex",
+     "slack",
+     "notion"
+    ],
+    "dim": false,
+    "medal": {
+     "bg": "hero-03",
+     "box": [
+      520,
+      0,
+      860,
+      340
+     ]
+    }
+   },
+   "s4": {
+    "bg": "ring-03",
+    "fit": 0.84,
+    "ring": [
+     380,
+     0,
+     900,
+     372
+    ]
+   },
+   "s6": {
+    "bg": "character-03",
+    "color": "orange"
+   },
+   "s7": {
+    "kind": "to_card",
+    "from": "codex",
+    "card": [
+     "00_source/frames/03_weather_app.png",
+     [
+      0,
+      0,
+      960,
+      520
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "youtube-thumbnail-production",
+  "owner": {
+    "name": "VIsion-Hub-KR"
+  },
+  "description": "유튜브 썸네일 스킬 1개를 담은 마켓플레이스",
+  "plugins": [
+    {
+      "name": "youtube-thumbnail-production",
+      "source": "./",
+      "description": "영상이나 대본으로 유튜브 썸네일 시안 7가지를 만들고, 고른 것만 1280×720으로 완성하는 스킬"
+    }
+  ]
+}

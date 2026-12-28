@@ -1,0 +1,4 @@
+interface:
+  display_name: "유튜브 썸네일 프로덕션"
+  short_description: "편마다 7스타일 1차 시안을 250×141 바둑판으로 보여 주고, 고른 칸만 1280×720으로 만듭니다"
+  default_prompt: "Use $youtube-thumbnail-production to make first-round thumbnails for this video: seven styles per episode as 250x141 previews on a coordinate grid, then build only the cells I pick at 1280x720."
